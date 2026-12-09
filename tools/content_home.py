@@ -19,7 +19,7 @@ HOME = {
         "hero": {
             "h1a": "Receita Recorrente", "h1b": "em uma só plataforma.",
             "sub": "O primeiro app de assinaturas da Shopify feito no Brasil", "flag": True, "sub2": "· B2C · D2C · B2B",
-            "cta1": "Instalar na Shopify", "cta2": "Ver quanto custa", "strip_label": "Integra com",
+            "cta1": "Agendar uma demo", "cta2": "Instalar na Shopify", "strip_label": "Integra com",
             "strip": ["Stone", "Barte", "Stripe", "PayPal"],
             "img_alt": "Pico nevado ao entardecer sob um céu violeta",
         },
@@ -66,7 +66,7 @@ HOME = {
             "ticket_label": "Ticket médio por pedido", "orders": "pedidos de assinatura por mês",
             "save_label": "Sua economia por ano",
             "save_note": "{pct} a menos que Recharge e Skio nesse volume. Na Everni, você paga {rate} do GMV.",
-            "cta": "Instalar na Shopify", "rows_label": "Custo mensal estimado",
+            "cta": "Agendar uma demo", "rows_label": "Custo mensal estimado",
             "fine": "Estimativa com preços públicos de tabela de Recharge e Skio em nov/2026 (mensalidade + % do GMV + taxa por pedido); planos sob negociação podem variar. Recharge e Skio são marcas de seus respectivos donos.",
             "js": {"cur": "US$ ", "cur2": "", "perMonth": "/mês", "to": " a ", "upTo": "até ", "pctTo": " a ",
                    "everniFormula": "{rate} do GMV, sem mensalidade"},
@@ -124,7 +124,7 @@ HOME = {
             "fine": "Integrações a caminho estão em desenvolvimento ou planejadas, sem data garantida. As marcas citadas pertencem aos seus respectivos donos.",
         },
         "pricing": {
-            "eyebrow": "Preços", "h2": "Growth together",
+            "eyebrow": "Preços", "h2": "Cresçam juntos",
             "lead": "Instalação gratuita e uma taxa única de {rate} do GMV mensal de assinaturas. Sem mensalidade, sem taxa por pedido e sem faixas para acompanhar.",
             "growth": {
                 "name": "Growth", "sub": "do GMV mensal de assinaturas. Tudo o que a Everni faz hoje, para qualquer tamanho de loja.",
@@ -204,7 +204,7 @@ HOME = {
         "hero": {
             "h1a": "Every subscription.", "h1b": "One platform.",
             "sub": "Native subscriptions for Shopify", "flag": False, "sub2": "· B2C · D2C · B2B",
-            "cta1": "Install on Shopify", "cta2": "See your savings", "strip_label": "Works with",
+            "cta1": "Book a demo", "cta2": "Install on Shopify", "strip_label": "Works with",
             "strip": ["Stripe", "PayPal", "Shopify Payments", "Authorize.net"],
             "img_alt": "Snow-capped peak at dusk under a violet sky",
         },
@@ -251,7 +251,7 @@ HOME = {
             "ticket_label": "Average order value", "orders": "subscription orders per month",
             "save_label": "Your yearly savings",
             "save_note": "{pct} less than Recharge and Skio at this volume. On Everni, you pay {rate} of GMV.",
-            "cta": "Install on Shopify", "rows_label": "Estimated monthly cost",
+            "cta": "Book a demo", "rows_label": "Estimated monthly cost",
             "fine": "Estimate based on Recharge and Skio public list prices as of Nov 2026 (monthly fee + % of GMV + per-order fee); negotiated plans may differ. Recharge and Skio are trademarks of their respective owners.",
             "js": {"cur": "$", "cur2": "$", "perMonth": "/mo", "to": " to ", "upTo": "up to ", "pctTo": " to ",
                    "everniFormula": "{rate} of GMV, no monthly fee"},

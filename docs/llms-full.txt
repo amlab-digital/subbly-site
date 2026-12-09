@@ -8,7 +8,7 @@ URL: https://geteverni.com/
 
 # Receita Recorrente em uma só plataforma.
 
-O primeiro app de assinaturas da Shopify feito no Brasil · B2C · D2C · B2B Instalar na Shopify Ver quanto custa Integra com Stone Barte Stripe PayPal
+O primeiro app de assinaturas da Shopify feito no Brasil · B2C · D2C · B2B Agendar uma demo Instalar na Shopify Integra com Stone Barte Stripe PayPal
 
 ## Vender por assinatura é manter uma relação.
 
@@ -73,7 +73,7 @@ Mova o GMV mensal de assinaturas e compare o custo mês a mês. GMV mensal de as
 
 ≈ 1.250 pedidos de assinatura por mês Sua economia por ano US$ 7.788 a 11.688
 
-56% a 66% a menos que Recharge e Skio nesse volume. Na Everni, você paga 1% do GMV. Instalar na Shopify
+56% a 66% a menos que Recharge e Skio nesse volume. Na Everni, você paga 1% do GMV. Agendar uma demo
 
 ### Custo mensal estimado
 - Skio Scale — US$ 599 + 1,25% + 20¢ por pedido US$ 1.474/mês
@@ -130,7 +130,7 @@ Do levantamento à primeira cobrança, o trabalho fica com a gente.
 
 Preços
 
-## Growth together
+## Cresçam juntos
 
 Instalação gratuita e uma taxa única de 1% do GMV mensal de assinaturas. Sem mensalidade, sem taxa por pedido e sem faixas para acompanhar.
 
@@ -470,9 +470,13 @@ Nos termos da LGPD, você pode solicitar:
 
 Para exercer seus direitos, fale com o nosso encarregado (seção 12). Clientes finais das lojas devem procurar primeiro o comerciante, que é o controlador dos seus dados; a Everni apoia o comerciante sempre que necessário. Respondemos dentro dos prazos legais.
 
-## Cookies, Armazenamento Local e Idioma
+## Cookies, Medição e Idioma
 
-Este site não usa cookies, ferramentas de análise nem publicidade. Ele usa apenas o armazenamento local do navegador para lembrar o idioma escolhido e o país detectado, como descrito na seção 2. Para escolher o idioma manualmente, use o seletor PT/EN no topo da página.
+Este site usa o Google Tag Manager e o Google Analytics e o Meta Ads (remarketing) para medir visitas e cliques e personalizar anúncios (por exemplo, em “Instalar na Shopify”) e melhorar o conteúdo. Essas ferramentas podem gravar cookies e coletar dados técnicos do navegador, como páginas visitadas, origem do acesso, tipo de dispositivo e um identificador aleatório. Não usamos esses dados para identificar você pessoalmente nem os vendemos a terceiros.
+
+Para visitantes do Espaço Econômico Europeu, do Reino Unido e da Suíça, a medição só é ativada com consentimento. Você pode bloquear ou apagar cookies nas configurações do seu navegador a qualquer momento.
+
+O site também usa o armazenamento local do navegador para lembrar o idioma escolhido e o país detectado, como descrito na seção 2. Para escolher o idioma manualmente, use o seletor PT/EN no topo da página.
 
 O painel administrativo da Everni usa apenas cookies essenciais, necessários para autenticação e funcionamento. O widget exibido na loja segue as configurações de cookies da própria loja.
 
@@ -500,7 +504,7 @@ URL: https://geteverni.com/en/
 
 # Every subscription. One platform.
 
-Native subscriptions for Shopify · B2C · D2C · B2B Install on Shopify See your savings Works with Stripe PayPal Shopify Payments Authorize.net
+Native subscriptions for Shopify · B2C · D2C · B2B Book a demo Install on Shopify Works with Stripe PayPal Shopify Payments Authorize.net
 
 ## Selling subscriptions means keeping a relationship.
 
@@ -565,7 +569,7 @@ Slide your monthly subscription GMV and compare the cost month by month. Monthly
 
 ≈ 1,250 subscription orders per month Your yearly savings $7,788 to $11,688
 
-56% to 66% less than Recharge and Skio at this volume. On Everni, you pay 1% of GMV. Install on Shopify
+56% to 66% less than Recharge and Skio at this volume. On Everni, you pay 1% of GMV. Book a demo
 
 ### Estimated monthly cost
 - Skio Scale — $599 + 1.25% + 20¢ per order $1,474/mo
@@ -964,9 +968,13 @@ Under the LGPD, you may request:
 
 To exercise your rights, contact our data protection officer (section 12). End customers of the stores should first contact the merchant, who is the controller of their data; Everni supports the merchant whenever needed. We respond within the legal deadlines.
 
-## Cookies, Local Storage and Language
+## Cookies, Analytics and Language
 
-This website does not use cookies, analytics or advertising. It only uses your browser’s local storage to remember the language you chose and the detected country, as described in section 2. To choose the language manually, use the PT/EN switch at the top of the page.
+This website uses Google Tag Manager and Google Analytics and Meta Ads (remarketing) to measure visits and clicks and personalize ads (for example, on “Install on Shopify”) and improve our content. These tools may set cookies and collect technical browser data, such as pages visited, traffic source, device type and a random identifier. We do not use this data to identify you personally and we do not sell it to third parties.
+
+For visitors in the European Economic Area, the United Kingdom and Switzerland, analytics only run with consent. You can block or delete cookies in your browser settings at any time.
+
+The website also uses your browser’s local storage to remember the language you chose and the detected country, as described in section 2. To choose the language manually, use the PT/EN switch at the top of the page.
 
 The Everni admin uses only essential cookies, required for authentication and operation. The widget shown in the store follows the store’s own cookie settings.
 

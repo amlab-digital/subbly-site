@@ -29,6 +29,15 @@ INSTALL = {"pt": "https://apps.shopify.com/subbly-subscriptions-app?locale=pt-BR
            "en": "https://apps.shopify.com/subbly-subscriptions-app?locale=en"}
 WHATSAPP = {"pt": "https://wa.me/5511955061996?text=Ol%C3%A1%2C%20Gostaria%20de%20saber%20como%20posso%20gerenciar%20melhor%20minhas%20assinaturas%20com%20a%20EVERNI.",
             "en": "https://wa.me/5511955061996?text=Hi%2C%20I%27d%20like%20to%20learn%20how%20Everni%20can%20help%20me%20manage%20my%20subscriptions."}
+CALENDLY = "https://calendly.com/gustavo-geteverni/30min?primary_color=5205b2"
+
+
+def cal_a(inner, cls=""):
+    """Âncora do popup do Calendly."""
+    c = f' class="{cls}"' if cls else ""
+    onclick = f"Calendly.initPopupWidget({{url: '{CALENDLY}'}});return false;"
+    return f'<a{c} href="{CALENDLY}" onclick="{onclick}">{inner}</a>'
+
 LINKEDIN = "https://www.linkedin.com/company/everni-official/"
 AMLAB = "https://amlab.com.br"
 # Formulário de novidades: crie um formulário grátis em https://formspree.io e troque SEU_FORM_ID.
@@ -39,7 +48,7 @@ FORM_ENDPOINT = "https://formspree.io/f/SEU_FORM_ID"
 # Vazio = nenhum script de medição é carregado e a Política de Privacidade continua dizendo que o site não usa cookies.
 # Preenchido = carrega o GTM com Consent Mode v2 (negado por padrão na UE/Reino Unido/Suíça), libera os domínios do Google
 # na CSP e troca a seção de cookies da Política de Privacidade pelo texto de medição (revise com o jurídico).
-GTM_ID = ""
+GTM_ID = "GTM-P6V586X4"
 
 # PREÇOS — plano único Growth (taxa sobre o GMV mensal de assinaturas) + Enterprise sob consulta.
 # Mudou a taxa? Troque "rate": hero, tabela comparativa, FAQ, JSON-LD, calculadora, montanha e llms.txt acompanham.
@@ -78,7 +87,7 @@ UI = {
     "pt": {"skip": "Pular para o conteúdo", "home_label": "Everni, página inicial", "nav_label": "Principal",
            "menu": "Menu", "lang_label": "Idioma", "install": "Instalar", "install_full": "Instalar na Shopify",
            "other_lang_aria": "English version", "home": "Início", "updated": "Última atualização",
-           "docs_label": "Documentos legais", "breadcrumb": "Você está aqui", "demo": "Agendar demo",
+           "docs_label": "Documentos legais", "breadcrumb": "Você está aqui", "demo": "Agendar demo", "demo_full": "Agendar uma demo",
            "wa_float": "Fale conosco",
            "nav": [("Como funciona", "product"), ("Para quem é", "who"), ("Quanto custa", "calc"), ("Integrações", "integrations"),
                    ("Migração", "migration"), ("Preços", "pricing"), ("FAQ", "faq")],
@@ -93,7 +102,7 @@ UI = {
     "en": {"skip": "Skip to content", "home_label": "Everni, home page", "nav_label": "Main",
            "menu": "Menu", "lang_label": "Language", "install": "Install", "install_full": "Install on Shopify",
            "other_lang_aria": "Versão em português", "home": "Home", "updated": "Last updated",
-           "docs_label": "Legal documents", "breadcrumb": "You are here", "demo": "Book a demo",
+           "docs_label": "Legal documents", "breadcrumb": "You are here", "demo": "Book a demo", "demo_full": "Book a demo",
            "wa_float": "Talk to us",
            "nav": [("How it works", "product"), ("Who it’s for", "who"), ("Savings", "calc"), ("Integrations", "integrations"),
                    ("Migration", "migration"), ("Pricing", "pricing"), ("FAQ", "faq")],
@@ -312,7 +321,9 @@ def head(lang, key, title, desc, graph, preload="", robots="index, follow, max-i
 <link rel="preload" href="/assets/fonts/montserrat-var-latin.woff2" as="font" type="font/woff2" crossorigin>
 {preload}
 <link rel="stylesheet" href="/assets/css/everni.css?v={v}">
-{gtm_head()}<script src="/assets/js/lang.js?v={v}"></script>
+{gtm_head()}<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+<script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+<script src="/assets/js/lang.js?v={v}"></script>
 <script src="/assets/js/site.js?v={v}" defer></script>
 {ld_script(graph)}
 </head>"""
@@ -353,8 +364,8 @@ def header(lang, key):
 <a class="brand" href="{ROUTES['home'][lang]}" aria-label="{t['home_label']}"{' aria-current="page"' if on_home else ''}><img src="/assets/img/logo-everni.svg" alt="" width="34" height="32"><span class="brand__name" aria-hidden="true">EVERNI</span></a>
 <nav id="site-nav" class="site-nav" aria-label="{t['nav_label']}">
 <ul>{nav}</ul>
-<a class="btn btn--dark btn--block site-nav__cta" href="{INSTALL[lang]}" target="_blank" rel="noopener">{t['install_full']}</a>
-<a class="btn btn--outline btn--block site-nav__cta" href="{WHATSAPP[lang]}" target="_blank" rel="noopener" data-track="demo">{t['demo']}</a>
+<a class="btn btn--dark btn--block site-nav__cta" href="{CALENDLY}" onclick="Calendly.initPopupWidget({{url: '{CALENDLY}'}});return false;">{t['demo_full']}</a>
+<a class="btn btn--outline btn--block site-nav__cta" href="{INSTALL[lang]}" target="_blank" rel="noopener">{t['install_full']}</a>
 </nav>
 <div class="header-actions">
 <nav class="lang-switch" aria-label="{t['lang_label']}">{switch}</nav>
@@ -457,7 +468,7 @@ def s_hero(lang, c):
 <div class="hero__content">
 <h1 id="hero-titulo">{e(hh['h1a'])}<span>{e(hh['h1b'])}</span></h1>
 <p class="hero__sub"><span>{e(hh['sub'])}</span>{flag}<span class="soft">{e(hh['sub2'])}</span></p>
-<div class="hero__ctas"><a class="btn btn--lime btn--pill" href="{INSTALL[lang]}" target="_blank" rel="noopener">{e(hh['cta1'])}</a><a class="btn btn--ghost btn--pill" href="#{ids['calc']}">{e(hh['cta2'])}</a></div>
+<div class="hero__ctas"><a class="btn btn--lime btn--pill" href="{CALENDLY}" onclick="Calendly.initPopupWidget({{url: '{CALENDLY}'}});return false;">{e(hh['cta1'])}</a><a class="btn btn--ghost btn--pill" href="{INSTALL[lang]}" target="_blank" rel="noopener">{e(hh['cta2'])}</a></div>
 </div>
 <div class="hero__strip"><div class="wrap"><span class="label">{e(hh['strip_label'])}</span>{strip}</div></div>
 </section>"""
@@ -552,7 +563,7 @@ def s_calc(lang, c):
 <div class="chips" role="group" aria-labelledby="calc-ticket-label">{chips}</div>
 <p class="calc__note">≈ <span id="calc-orders">{d['orders']}</span> {e(k['orders'])}</p></div>
 <div class="calc__save" aria-live="polite"><span class="calc__label">{e(k['save_label'])}</span><span class="calc__big calc__big--violet" id="calc-save">{d['save']}</span><p class="calc__note">{note}</p></div>
-<a class="btn btn--dark" href="{INSTALL[lang]}" target="_blank" rel="noopener">{e(k['cta'])}</a>
+<a class="btn btn--lime" href="{CALENDLY}" onclick="Calendly.initPopupWidget({{url: '{CALENDLY}'}});return false;">{e(k['cta'])}</a>
 </div>
 <div class="calc__panel"><h3 class="calc__label" id="calc-rows-label">{e(k['rows_label'])}</h3>
 <ol class="rows" id="calc-rows" aria-labelledby="calc-rows-label">{d['rows']}</ol>
@@ -714,7 +725,7 @@ def s_contact(lang, c):
 <div class="wrap contact reveal">
 <div class="contact__col"><h2 id="contato-titulo">{e(k['c1h'])}</h2><p>{e(k['c1p'])}</p>
 <div class="contact__links"><a href="mailto:{EMAIL}">{e(k['email'])}</a>{ext_link(WHATSAPP[lang], e(k['wa']))}</div></div>
-<div class="contact__col"><h2>{e(k['c2h'])}</h2><p>{e(k['c2p'])}</p><div class="contact__links">{ext_link(WHATSAPP[lang], e(k['c2b']))}</div></div>
+<div class="contact__col"><h2>{e(k['c2h'])}</h2><p>{e(k['c2p'])}</p><div class="contact__links">{cal_a(e(k['c2b']))}</div></div>
 <div class="contact__col">
 <h2 id="news-titulo">{e(k['c3h'])}</h2>
 <form class="stack" action="{FORM_ENDPOINT}" method="POST" data-newsletter data-fallback="{EMAIL}" data-msg="{e(json.dumps(msg, ensure_ascii=False))}" aria-labelledby="news-titulo" novalidate>
