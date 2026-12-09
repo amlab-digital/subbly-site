@@ -62,9 +62,9 @@ OG_LOCALE = {"pt": "pt_BR", "en": "en_US"}
 
 def csp():
     gtm = bool(GTM_ID)
-    g_script = " https://www.googletagmanager.com" if gtm else ""
-    g_img = " https://www.googletagmanager.com https://*.google-analytics.com https://*.g.doubleclick.net https://*.google.com" if gtm else ""
-    g_conn = " https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net" if gtm else ""
+    g_script = " https://www.googletagmanager.com https://www.googleadservices.com https://www.google.com https://googleads.g.doubleclick.net" if gtm else ""
+    g_img = " https://www.googletagmanager.com https://*.google-analytics.com https://*.g.doubleclick.net https://*.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://pagead2.googlesyndication.com https://www.google.com https://www.google.com.br" if gtm else ""
+    g_conn = " https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.googletagmanager.com https://analytics.google.com https://stats.g.doubleclick.net https://www.googleadservices.com https://googleads.g.doubleclick.net https://pagead2.googlesyndication.com https://www.google.com https://www.google.com.br https://ad.doubleclick.net" if gtm else ""
     g_frame = "frame-src https://www.googletagmanager.com; " if gtm else ""
     return ("default-src 'self'; script-src 'self'" + g_script + "; style-src 'self'; img-src 'self' data:" + g_img + "; font-src 'self'; "
             "connect-src 'self' https://api.country.is https://ipapi.co https://formspree.io" + g_conn + "; " + g_frame +
